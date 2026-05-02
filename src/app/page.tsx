@@ -110,12 +110,12 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="fade-slide-delay relative mx-auto grid w-full max-w-xl grid-cols-[0.72fr_1fr] items-center gap-4 sm:gap-7">
-          <div className="z-10 translate-x-2 sm:translate-x-6">
+        <div className="fade-slide-delay relative mx-auto grid w-full max-w-2xl grid-cols-1 items-center justify-items-center gap-8 sm:grid-cols-[0.68fr_1fr] sm:gap-12 lg:gap-14">
+          <div className="z-10 sm:justify-self-end">
             <QRCodeCard url={playStoreUrl} />
             <p className="mt-4 text-center text-sm font-semibold text-slate-300">Google Play</p>
           </div>
-          <div className="relative -ml-6">
+          <div className="relative sm:justify-self-start">
             <div className="absolute inset-10 rounded-full bg-blue-500/20 blur-3xl" />
             <PhoneMockup />
           </div>
